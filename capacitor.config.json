@@ -1,0 +1,11 @@
+{
+  "appId": "com.example.supms",
+  "appName": "Supms",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

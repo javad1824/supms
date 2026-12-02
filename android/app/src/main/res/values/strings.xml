@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">پیگیر خرید</string>
+    <string name="title_activity_main">پیگیر خرید</string>
+    <string name="package_name">ir.peygirkharid.app</string>
+    <string name="custom_url_scheme">ir.peygirkharid.app</string>
+</resources>
